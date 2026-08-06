@@ -1,0 +1,664 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0f0f0f;
+    color:#ffffff;
+    overflow-x:hidden;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* =========================
+   COLORS
+========================= */
+
+:root{
+    --gold:#d4af37;
+    --dark:#0f0f0f;
+    --card:#161616;
+    --white:#ffffff;
+    --gray:#bdbdbd;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+section{
+    scroll-margin-top:80px;
+}
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    background:rgba(15,15,15,.7);
+    backdrop-filter:blur(20px);
+
+    z-index:1000;
+    transition:background 0.3s ease;
+}
+
+.logo{
+    font-size:28px;
+    font-family:'Cormorant Garamond',serif;
+    color:var(--gold);
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:var(--gold);
+}
+
+.nav-actions{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.nav-actions i{
+    cursor:pointer;
+    transition:.3s;
+}
+
+.nav-actions i:hover{
+    color:var(--gold);
+}
+
+#themeBtn{
+    border:none;
+    background:var(--gold);
+    padding:10px 14px;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:1rem;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    gap:50px;
+
+    padding:120px 10%;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.tag{
+    display:inline-block;
+
+    padding:8px 20px;
+
+    border:1px solid var(--gold);
+
+    color:var(--gold);
+
+    border-radius:50px;
+
+    margin-bottom:20px;
+}
+
+.hero-content h1{
+    font-size:70px;
+    line-height:1.1;
+
+    font-family:'Cormorant Garamond',serif;
+
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    color:var(--gray);
+
+    line-height:1.8;
+
+    max-width:550px;
+}
+
+.hero-buttons{
+    margin-top:35px;
+
+    display:flex;
+    gap:20px;
+}
+
+.shop-btn,
+.explore-btn{
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    transition:.4s;
+}
+
+.shop-btn{
+    background:var(--gold);
+    color:black;
+}
+
+.explore-btn{
+    background:transparent;
+    border:1px solid var(--gold);
+    color:var(--gold);
+}
+
+.shop-btn:hover,
+.explore-btn:hover{
+    transform:translateY(-5px);
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:30px;
+
+    box-shadow:
+    0 20px 50px rgba(212,175,55,.2);
+}
+
+/* =========================
+   STATS
+========================= */
+
+.stats{
+    padding:80px 8%;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+}
+
+.stat-card{
+    background:var(--card);
+
+    text-align:center;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    transition:.4s;
+}
+
+.stat-card:hover{
+    transform:translateY(-10px);
+}
+
+.stat-card h2{
+    color:var(--gold);
+    font-size:45px;
+}
+
+/* =========================
+   SECTION HEADER
+========================= */
+
+.section-header{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-header span{
+    color:var(--gold);
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+.section-header h2{
+    font-size:50px;
+    margin-top:10px;
+
+    font-family:'Cormorant Garamond',serif;
+}
+
+/* =========================
+   PRODUCTS
+========================= */
+
+#collection{
+    padding:100px 8%;
+}
+
+.products{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+
+    gap:30px;
+}
+
+.product-card{
+    background:var(--card);
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    text-align:center;
+
+    transition:.5s , background-color 0.3s ease;;
+}
+
+.product-card:hover{
+    transform:
+    translateY(-10px)
+    scale(1.03);
+}
+
+.product-card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.product-card h3{
+    margin-top:20px;
+}
+
+.product-card p{
+    color:var(--gray);
+    padding:10px 20px;
+}
+
+.product-card span{
+    display:block;
+
+    color:var(--gold);
+
+    font-size:22px;
+
+    margin-bottom:15px;
+}
+
+.product-card button{
+    margin-bottom:25px;
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:var(--gold);
+
+    cursor:pointer;
+}
+
+/* =========================
+   BEST SELLERS
+========================= */
+
+#bestseller{
+    padding:100px 8%;
+}
+
+.bestseller-grid{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+}
+
+.best-card{
+    background:var(--card);
+
+    padding:40px;
+
+    text-align:center;
+
+    border-radius:25px;
+    transition: background-color 0.3s ease;
+}
+
+/* =========================
+   NOTES
+========================= */
+
+.notes{
+    padding:100px 8%;
+}
+
+.notes-grid{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+}
+
+.note-card{
+    background:var(--card);
+
+    padding:40px;
+
+    border-radius:25px;
+
+    text-align:center;
+    transition:background-color 0.3s ease;
+}
+
+/* =========================
+   STORY
+========================= */
+
+#story{
+    padding:120px 10%;
+    text-align:center;
+}
+
+.story-content span{
+    color:var(--gold);
+}
+
+.story-content h2{
+    font-size:55px;
+    margin:20px 0;
+
+    font-family:'Cormorant Garamond',serif;
+}
+
+.story-content p{
+    max-width:800px;
+    margin:auto;
+    color:var(--gray);
+    line-height:1.8;
+}
+
+/* =========================
+   TESTIMONIALS
+========================= */
+
+#reviews{
+    padding:100px 8%;
+}
+
+.testimonial{
+    display:none;
+
+    max-width:700px;
+
+    margin:auto;
+
+    background:var(--card);
+
+    padding:40px;
+
+    border-radius:25px;
+
+    text-align:center;
+    transition:background-color 0.3s ease;
+}
+.testimonial.active{
+    display:block;
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery{
+    padding:100px 8%;
+}
+
+.gallery-grid{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+
+    border-radius:20px;
+
+    transition:.4s;
+    cursor:pointer;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+.gallery-grid img.zoomed{
+    transform:scale(1.2);
+    z-index:10;
+    position:relative;
+    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+/* =========================
+   NEWSLETTER
+========================= */
+
+.newsletter{
+    text-align:center;
+    padding:120px 20px;
+}
+
+.newsletter p{
+    margin:15px 0 25px;
+}
+
+.newsletter-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.newsletter-box input{
+    width:350px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:50px;
+    outline:none;
+}
+
+.newsletter-box button{
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:var(--gold);
+
+    cursor:pointer;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#000;
+
+    padding:80px 10%;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+}
+
+.footer-box h3,
+.footer-box h4{
+    color:var(--gold);
+    margin-bottom:15px;
+}
+
+.footer-box a{
+    display:block;
+    text-decoration:none;
+    color:white;
+    margin:10px 0;
+}
+
+/* =========================
+   WHATSAPP BUTTON
+========================= */
+
+.whatsapp-btn{
+    position:fixed;
+
+    right:20px;
+    bottom:20px;
+
+    width:60px;
+    height:60px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:#25d366;
+
+    color:white;
+
+    border-radius:50%;
+
+    font-size:28px;
+
+    text-decoration:none;
+
+    z-index:999;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:992px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-content h1{
+        font-size:50px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+}
+
+@media(max-width:600px){
+
+    .hero-content h1{
+        font-size:40px;
+    }
+
+    .section-header h2{
+        font-size:36px;
+    }
+
+    .story-content h2{
+        font-size:40px;
+    }
+
+    .newsletter-box input{
+        width:100%;
+    }
+}
+/* =========================
+    DARK MODE TOGGLE STYLES
+    ========================= */
+  body.dark{
+    background-color:#ffffff;
+    color:#0f0f0f;
+
+  }
+  body.dark .navbar{
+    background:rgba(255, 255, 255, 0.9);
+
+  }
+  body.dark .nav-links a,
+body.dark .footer-box a {
+    color: #0f0f0f;
+}
+
+body.dark footer {
+    background: #f8f8f8;
+}
+
+body.dark .stat-card,
+body.dark .product-card,
+body.dark .best-card,
+body.dark .note-card,
+body.dark .testimonial {
+    background: #f0f0f0;
+    color: #0f0f0f;
+}
+
+body.dark .product-card p,
+body.dark .hero-content p,
+body.dark .story-content p {
+    color: #555555;
+}
